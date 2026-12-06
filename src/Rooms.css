@@ -1,0 +1,120 @@
+.inline-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  margin-bottom: 4px;
+  color: inherit;
+  font: inherit;
+  font-size: .82rem;
+}
+
+.room-heading .page-title {
+  text-shadow: 0 2px 6px #430712;
+}
+
+.room-list,
+.room-roster,
+.room-messages,
+.reveal-pairs,
+.wish-items {
+  display: grid;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.room-list { gap: 12px; }
+.room-card { display: grid; gap: .55rem; text-decoration: none; }
+.room-card p,
+.room-messages p,
+.wish-items p { margin: 0; overflow-wrap: anywhere; }
+
+.room-card-title {
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.room-card-title h2,
+.room-hero h1 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.room-hero h1 { font: 700 clamp(36px, 7vw, 54px)/.95 var(--title); }
+
+.room-card .pill { justify-self: start; }
+
+.room-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: .7rem;
+  margin: 0;
+}
+
+.room-facts div { min-width: 0; }
+.room-facts dt { font-size: .76rem; opacity: .8; }
+.room-facts dd { margin: .15rem 0 0; font-weight: 750; }
+
+.room-code-input {
+  text-align: center;
+  letter-spacing: .45em;
+  font-size: 1.4rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.invitation-card summary {
+  cursor: pointer;
+  font-weight: 760;
+}
+.invitation-body { margin-top: .9rem; }
+.invite-code { margin-left: .4rem; letter-spacing: .16em; font-variant-numeric: tabular-nums; }
+.invite-qr { display: block; justify-self: center; border-radius: 12px; background: white; }
+.room-roster { gap: .65rem; }
+.room-roster li { align-items: center; }
+.room-roster li > span,
+.room-roster li > strong { min-width: 0; overflow-wrap: anywhere; }
+.room-roster .button { margin-left: auto; }
+.room-roster img.avatar,
+.recipient-card img.avatar { object-fit: cover; }
+.recipient-card { align-items: center; }
+
+.room-progress { display: grid; gap: .8rem; }
+.room-progress label { display: grid; grid-template-columns: 1fr auto; gap: .3rem .6rem; }
+.room-progress progress { display: block; width: 100%; grid-column: 1 / -1; accent-color: #24674d; }
+
+.reveal-pairs li,
+.wish-items li { padding: .55rem 0; }
+.reveal-pairs li + li,
+.wish-items li + li { border-top: 1px solid #d6c3aa; }
+.wish-edit-item { min-width: 0; border: 1px solid #d6c3aa; border-radius: 12px; }
+.wishlist-form input,
+.wishlist-form textarea { width: 100%; }
+
+.room-thread {
+  max-height: 54dvh;
+  min-height: 125px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.room-messages { gap: .65rem; }
+.room-messages li {
+  justify-self: start;
+  display: grid;
+  gap: .2rem;
+  max-width: 92%;
+  padding: .55rem .8rem;
+  border-radius: 14px 14px 14px 3px;
+  background: #faebd7;
+  color: #382018;
+}
+.room-messages li.self {
+  justify-self: end;
+  background: #e2efe0;
+  color: #173a29;
+  border-radius: 14px 14px 3px 14px;
+}
+.room-messages strong,
+.room-messages time { font-size: .75rem; }
+.room-messages time { justify-self: end; opacity: .78; }
+.room-messages p { white-space: pre-wrap; }
